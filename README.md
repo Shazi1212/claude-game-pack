@@ -1,5 +1,7 @@
 # The GAME pack
 
+![The bot steers the yellow block through every gap](demo.webp)
+
 Claude made a game in one file, then wrote a player that teaches itself to beat it.
 
 - `game.html` is the game (DROP). Open it in a browser and play: left/right arrows or tap. Dodge 500 rows to win.
